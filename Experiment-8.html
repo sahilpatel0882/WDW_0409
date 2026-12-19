@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Page for Student Profile card</title>
+    <style>
+        body{
+            font-family:"Times New Roman",serif;
+            margin:0;
+            background-color:#ffffff;
+        }
+        .container{
+            display:flex;
+            flex-direction:row;
+            justify-content:center;
+            align-items:center;
+            flex-wrap:wrap;
+            gap:20px;
+            padding:30px 20px;
+
+        }
+        .card{
+            width:220px ;
+            padding:20px 10px;
+            background-color:#ffffff;
+            border-radius:8px;
+            box-shadow:0 2px 8px rgba(0,0,0,0.15);
+            text-align:center;
+
+        }
+        .avatar{
+            width:64px;
+            height:64px;
+            margin:0 auto 12px;
+            border-radius:50%;
+            background-color:#0d6efd;
+            color:white;
+            font-family:Arial,sans-serif;
+            font-weight:bold;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+        }
+        .card h3{
+            margin:0 0 6px;
+            font-size:15px;
+            color:#444;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="avatar">JK</div>
+            <h3>Jeet Kumar</h3>
+            <p>BTECH-CSE</p>
+            <p>Roll No:21CS1007</p>
+            <p>1st Year</p>
+        </div>
+        <div class="card">
+            <div class="avatar">AR</div>
+            <h3>Asha Rani</h3>
+            <p>BTECH-IT</p>
+            <p>Roll No:21IT1012</p>
+            <p>1st Year</p>
+        </div>
+        <div class="card">
+            <div class="avatar">RK</div>
+            <h3>Rohit Kumar</h3>
+            <p>BTECH-ECE</p>
+            <p>Roll No:21EC1009</p>
+            <p>1st Year</p>
+        </div>
+    </div>
+    <footer>
+        Name-Sahil Kumar
+        Adm No-2026B15310409
+        CSE(AIML-5)
+    </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web page for navigation menu</title>
+    <style>
+        body{
+            font-family:"Times New Roman",serif;
+            margin:20px;
+        }
+        .container{
+            border:1px solid#000;
+            padding-bottom:20px;
+        }
+        header{
+            display:block;
+            background-color:#d0d0d0;
+            text-align:center;
+            font-size:12px;
+            padding:12px;
+        }
+        highlight{
+            color:red;
+        }
+        .menu-float a{
+            float:left;
+            background-color:#b3d9ff;
+            color:#1a4f8a;
+            border:1px solid#7fb2e5;
+            padding:4px 6px;
+            margin:6px 4px 0 2px;
+            font-size:12px;
+            text-decoration:none;
+
+        }
+        .menu-inline{
+            display:block;
+            clear:both;
+        }
+        .menu-inline a{
+            display:inline-block;
+            background-color:#90ee90;
+            color:#1b5e20;
+            border:1px solid #6cc96c;
+            padding:4px 6px;
+            margin:6px 4px 0 2px;
+            font-size:12px;
+            text-decoration:none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>My<span class="highlight">Website</span>Navigation</header>
+        <nav class="menu-float">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#Services">Services</a>
+            <a href="Contact">Contact</a>
+        </nav>
+        <div class="clear"></div>
+        <nav class="menu-inline">
+            <a href="#Dashboard">Dashboard</a>
+            <a href="#Profile">Profile</a>
+            <a href="Messages">Messages</a>
+            <a href="#Logout">Logout</a>
+        </nav>
+    </div>
+    <footer>
+        Name-Sahil Kumar
+        Adm no-2026B15310409
+        CSE(AIML-5)
+    </footer>
+</body>
+</html>

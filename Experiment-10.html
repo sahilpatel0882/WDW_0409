@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase-Responsive Navbar</title>
+    <style>
+        *{
+            box-sizing:border-box;
+        }
+        body{
+            margin:0;
+            font-family:"Times New Roman",serif;
+        }
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            background-color:#111;
+            color:#fff;
+            padding:0.8rem 1.5rem;
+        }
+        .logo{
+            font-size:1.2 rem;
+            font-weight:bold;
+        }
+        .menu{
+            display:flex;
+            gap:1.5rem;
+            list-style:none;
+            margin:0;
+            padding:0;
+        }
+        .menu li{
+            margin:0 0.75rem;
+        }
+        .navbar a{
+            color:#fff;
+            text-decoration:none;
+            font-size:0.8rem;
+        }
+        .navbar a:hover{
+            color:#ffc107;
+        }
+        .actions{
+            display:flex;
+            gap:1rem;
+            font-weight:bold;
+        }
+        .content{
+            display:block;
+            padding:0.5rem 0.8rem;
+        }
+        .content h2{
+            display:block;
+            margin:0;
+            font-size:1rem;
+        }
+        .content p{
+            display:block;
+            float:none;
+            margin:4px 0 0 0;
+            font-size:0.75rem;
+        }
+        @media(max-width:768px){
+            .navbar{
+                flex-direction:column;
+                gap:0.8rem;
+            }
+            menu{
+                flex-wrap:wrap;
+                justify-content:center;
+                gap:1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">ShopEase</div>
+        <ul class="menu">
+            <li><a href="#home">Home </a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#deals">Deals</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="actions">
+            <a href="#cart">Cart&#128722;</a>
+            <a href="#login">Login</a>
+        </div>
+    </header>
+    <main class="content">
+        <h2>Welcome to ShopEase!</h2>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </main>
+    <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+    <footer>
+        Name-Sahil Kumar
+        Adm no- 2026B15310409 
+        CSE(AIML-5)
+    </footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Grid webpage</title>
+    <style>
+        *{
+            box-sizing:border-box;
+        }
+        body{
+            margin:0;
+            padding:20px;
+            font-family:Arial, Helvetica, sans-serif;
+            background-color:#f4f4f4;
+        }
+        h1{
+            text-align:center;
+            font-size:18px;
+            margin:0 0 20px;
+        }
+        .grid{
+
+            display:grid;
+            grid-template-columns:repeat(4, 1fr);
+            gap:16px;
+        }
+        .card{
+            background-color:#ffffff;
+            padding:10px;
+            border-radius:6px;
+            box-shadow:0 1px 4px rgba(0,0,0,0.15);
+            text-align:center;
+        }
+        .card img{
+            width:100%;
+            height:auto;
+        }
+        .card h3{
+            margin:8px 0 4px;
+            font-size:13px;
+        }
+        .card p{
+            margin:4px 0;
+            font-size:10px;
+            color:#666;
+        }
+        .price{
+            font-size:11px;
+            font-weight:bold;
+            color:#222;
+        }
+        @media(max-width:1024px){
+            .grid{
+                grid-template-columns:repeat(2, 1fr);
+            }
+        }
+        @media(max-width:600px){
+            .grid{
+                grid-template-columns:1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Responsive Product Grid</h1>
+    <div class="grid">
+        <div class="card">
+            <img src="https://cdn.shopify.com/s/files/1/0953/2732/2416/files/Gemini_Generated_Image_rskz2drskz2drskz.png?v=1763665327"alt="Earbuds">
+            <h3> Boult Pro buds</h3>
+            <p>High quality item with great features</p>
+            <p class="price">&#8377;499</p>
+        </div>
+        <div class="card">
+            <img src="https://safaribags.com/cdn/shop/files/Artboard1_d1b55ad1-ea29-49c8-80a1-730765d4f2aa_1200x.jpg?v=1781689227"alt="Leather bag">
+            <h3> Safari Leather Bag</h3>
+            <p>Durable and stylish for daily use</p>
+            <p class="price">&#8377;799</p>
+        </div>
+        <div class="card">
+            <img src="https://media.gq.com/photos/660d999c55c59876ea540df1/master/pass/expensive-sneakers.jpg"alt="Sneakers">
+            <h3> Nike Shoe</h3>
+            <p>lightweight and comfortable</p>
+            <p class="price">&#8377;1299</p>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyY_Gro4jAot_RdrmWC6lfd6OB1gCGNkUCZsmH5sWZmQ&s=10"alt="watches">
+            <h3> Rolex premium watch</h3>
+            <p>Trendy Design with premium quality</p>
+            <p class="price">&#8377;1599</p>
+        </div>
+    </div>
+    <br><br>
+    <footer>
+        Name-Sahil Kumar<br>
+        Adm no-2026B15310409 <br>
+        CSE(AIML-5)
+    </footer>
+</body>
+</html>

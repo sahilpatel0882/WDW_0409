@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive E-commerce Navbar with hamburger menu</title>
+    <style>
+        *{
+            box-sizing:border-box;
+        }
+        body{
+            margin:0;
+            font-family:"Times New Roman",serif;
+        }
+        a{
+            color:#fff;
+            text-decoration:none;
+        }
+        a:hover{
+            color:#ffc107;
+        }
+        .navbar{
+            display:flex;
+            flex-wrap:wrap;
+            justify-content:space-between;
+            align-items:center;
+            background-color:#222;
+            color:#fff;
+        }
+        .logo{
+            padding:1rem 1.5rem;
+            font-size:1.6rem;
+            font-weight:bold;
+        }
+        #toggle{
+            display:none;
+        }
+        .hamburger{
+            font-size:2rem;
+            cursor:pointer;
+        }
+        .actions{
+            display:flex;
+            gap:1rem;
+            padding:1rem 1.5rem;
+            font-weight:bold;
+        }
+        .menu{
+            display:none;
+            order:4;
+            width:100%;
+            margin:0;
+            padding:1rem 0;
+            list-style:none;
+            text-align:center;
+            background-color:#333;
+        }
+        .menu a{
+            display:block;
+            padding:0.8rem;
+        }
+        #toggle:checked~ .menu{
+            display:block;
+        }
+        @media(min-width:769px){
+            .hamburger{
+                display:none;
+            }
+            .menu,
+            #toggle:checked~ .menu{
+                display:flex;
+                order:0;
+                width:auto;
+                padding:0;
+                gap:1rem;
+                background-color:transparent;
+            }
+        }
+        footer{
+            margin-top:250px;
+            padding:1rem;
+        }
+    </style>
+</head>
+<body>
+   <header class="navbar">
+    <div class="logo">ShopEase</div>
+    <input type="checkbox" id="toggle">
+    <label for="toggle" class="hamburger">&#9776;</label>
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Categories</a></li>
+        <li><a href="#">Deals</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="action">
+        <a href="#">Cart &#128722;</a>
+        <a href="#">Login</a>
+    </div>
+   </header> 
+   <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+   <footer>
+    Name-Sahil Kumar
+    Adm no-2026B15310409 
+    CSE(AIML-5)
+   </footer>
+</body>
+</html>
